@@ -4,7 +4,7 @@
 ## [API Documentation](https://github.com/josh-willy91/goodClips/wiki/API-Documentation)
 API routes that return JSON and that will be used by the frontend routes for accessing the database from the backend
 
-## [Database Schema](https://github.com/dmontoya1600/group-project-12/wiki/Database-Schema)
+## [Database Schema](https://github.com/josh-willy91/goodClips/wiki/Database-Schema)
 Schema of the PostgresQL database
 
 ## [Frontend Routes](https://github.com/dmontoya1600/group-project-12/wiki/Frontend-Routes)
